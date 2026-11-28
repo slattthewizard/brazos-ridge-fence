@@ -566,7 +566,8 @@
   },
   {
     "draft": "drafts/bump-gate-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-11-28T21:56:34.725138Z"
   },
   {
     "draft": "drafts/cattle-guards-and-horses-2026-11-23.md",
