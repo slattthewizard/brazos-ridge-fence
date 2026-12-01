@@ -576,7 +576,8 @@
   },
   {
     "draft": "drafts/how-to-build-a-cattle-guard-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-01T05:17:19.418291Z"
   },
   {
     "draft": "drafts/cattle-guard-wings-2026-11-23.md",
