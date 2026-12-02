@@ -581,7 +581,8 @@
   },
   {
     "draft": "drafts/cattle-guard-wings-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-02T12:45:26.880893Z"
   },
   {
     "draft": "drafts/donkey-fence-2026-11-23.md",

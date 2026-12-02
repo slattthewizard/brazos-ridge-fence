@@ -1,1 +1,1 @@
-Publish blog post: how-to-build-a-cattle-guard
+Publish blog post: cattle-guard-wings
