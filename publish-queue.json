@@ -586,7 +586,8 @@
   },
   {
     "draft": "drafts/donkey-fence-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-03T16:57:15.445534Z"
   },
   {
     "draft": "drafts/fencing-for-pigs-2026-11-23.md",
