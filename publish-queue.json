@@ -631,7 +631,8 @@
   },
   {
     "draft": "drafts/electric-fence-gate-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-13T05:45:07.246990Z"
   },
   {
     "draft": "drafts/fire-damaged-fence-2026-11-23.md",
